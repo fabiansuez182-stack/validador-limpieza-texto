@@ -1,0 +1,50 @@
+   jUaN      pÉrez\t\nGARCIA   |Juan Pérez Garcia
+  hOLA   MUNDO  |Hola Mundo
+HELLO WORLD|Hello World
+  hello   world  |Hello World
+a|A
+|
+     |
+\t|
+\t\n\r\t|
+\t  \n  \r\t|
+  eJEMPLO  |Ejemplo
+JUAN|Juan
+  pÉREZ  |Pérez
+\tgARCIA\n|Garcia
+  mARÍA  |María
+\t\tHOLA\t\tMUNDO\t\t|Hola Mundo
+\tjUaN\t\npÉrez\nGARCIA\t|Juan Pérez Garcia
+\tA\tB\tC\t|A B C
+palabra1\tpalabra2|Palabra1 Palabra2
+  María\tJosé  |María José
+linea1\nlinea2|Linea1 Linea2
+a\nb\nc|A B C
+\n\nHOLA\n\nMUNDO\n\n|Hola Mundo
+primera\nsegunda\ntercera|Primera Segunda Tercera
+inicio\n\n\nfin|Inicio Fin
+palabra1   palabra2|Palabra1 Palabra2
+a   b    c|A B C
+  x   y   z  |X Y Z
+uno        dos|Uno Dos
+  a   b    c     d  |A B C D
+  MÉDICO   cirujano  |Médico Cirujano
+  jOSÉ   MANUEL\tRODRÍGUEZ\n  |José Manuel Rodríguez
+ÁNGEL|Ángel
+  nÚÑEZ  |Núñez
+MUÑOZ|Muñoz
+  hOLA   123  |Hola 123
+123|123
+  abc  123  xyz  |Abc 123 Xyz
+  dÓNALD   TRUMP  |Dónald Trump
+éÑE|Éñe
+\t\r\n\t\r\n|
+  |
+word|Word
+  multiple   \t   whitespace  \n  types  |Multiple Whitespace Types
+leading\ntrailing\n|Leading Trailing
+  fELIPE   gONZÁLEZ\t\nMÁRQUEZ  |Felipe González Márquez
+  lUZ   aNGÉLICA  |Luz Angélica
+JUAN CARLOS|Juan Carlos
+  mARÍA\tDEL\npILAR  |María Del Pilar
+  aLEXÁNDER   hAMILTON  |Alexánder Hamilton
